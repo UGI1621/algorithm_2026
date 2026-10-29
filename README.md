@@ -1,7 +1,13 @@
 # algorithm_2026
 
-### HOMEWORK2
 
+### HOMEWORK4
+[infix to postfix](./homework/infixToPostfix/infixToPostfix.pde)
+<br>
+
+<img src="./homework/infixToPostfix/infixToPostfix.png" width="80%" height="80%"/>
+
+### HOMEWORK3
 [BTS Trevalse](./homework/BinarySearch/BinarySearch.pde)
 <br>
 [BTree](./homework/BinarySearch/BTree.pde)
@@ -10,6 +16,8 @@
 
 <img src="./homework/BinarySearch/homework4.png" width="50%" height="50%"/>
 
+
+### HOMEWORK2
 [BubbleSortAnimation](./homework/BubbleSortAnimation/BubbleSortAnimation.pde)
 <br>
 [Array](./homework/BubbleSortAnimation/Array.pde)
