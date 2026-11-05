@@ -1,6 +1,12 @@
 # algorithm_2026
 
 
+### HMOMEWORK5
+[pebble](./homework/pebble/pebble.pde)
+<br>
+
+<img src="./homework/pebble/pebble.png" width="50%" height="50%"/>
+
 ### HOMEWORK4
 [infix to postfix](./homework/infixToPostfix/infixToPostfix.pde)
 <br>
