@@ -1,5 +1,16 @@
 # algorithm_2026
 
+### HMOMEWORK7
+[dfsbfs](./homework/MinimumSpanningTree_Kruskal/MinimumSpanningTree_Kruskal.pde)
+<br>
+
+<img src="./homework/MinimumSpanningTree_Kruskal/MinimumSpanningTree_Kruskal.png" width="50%" height="50%"/>
+
+### HMOMEWORK6
+[dfsbfs](./homework/bfsdfs/bfsdfs.pde)
+<br>
+
+<img src="./homework/bfsdfs/bfsdfs.png" width="50%" height="50%"/>
 
 ### HMOMEWORK5
 [pebble](./homework/pebble/pebble.pde)
